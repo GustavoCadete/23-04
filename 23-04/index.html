@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<form>, initial-scale=1.0">
+    <title>Login</title>
+</head>
+<body>
+    <form onsubmit="return validarLogin()">
+        
+        <label>Usuário: </label><br>
+        <input type="text" id="usuario"><br><br>
+
+        <label>Senha: </label><br>
+        <input type="password" id="senha"><br><br>
+
+        <button type="submit">Entrar</button>
+    
+    </form>
+
+    <p id="mensagem"></p>
+
+    <script>
+            function validarLogin() {
+                var usuario = document.getElementById("usuario").value;
+                var senha = document.getElementById("senha").value;
+                var mensagem = document.getElementById("mensagem");
+            
+                if (usuario === "user" && senha === "1234") {
+                    mensagem.innerHTML = "Login realizado com sucesso.";
+                
+                } else {
+                    mensagem.innerHTML = "Usuário ou senha incorretos!";
+                }
+                return false; //impedir o carragamento da página
+            }
+    </script>
+</body>
+</html>
