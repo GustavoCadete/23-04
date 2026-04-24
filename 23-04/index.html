@@ -1,39 +1,40 @@
 <!DOCTYPE html>
 <html lang="pt-br">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=<form>, initial-scale=1.0">
-    <title>Login</title>
-</head>
-<body>
-    <form onsubmit="return validarLogin()">
-        
-        <label>Usuário: </label><br>
-        <input type="text" id="usuario"><br><br>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=<form>, initial-scale=1.0">
+        <title>Login</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <div class="Login-box">
+            <h2>Login</h2>
+                <form onsubmit="return validarLogin()">
+                    <label>Usuário: </label><br>
+                    <input type="text" id="usuario"><br><br>
 
-        <label>Senha: </label><br>
-        <input type="password" id="senha"><br><br>
+                    <label>Senha: </label><br>
+                    <input type="password" id="senha"><br><br>
 
-        <button type="submit">Entrar</button>
-    
-    </form>
+                    <button type="submit">Entrar</button>
+                </form>
+        </div>    
+        <p id="mensagem"></p>
 
-    <p id="mensagem"></p>
-
-    <script>
-            function validarLogin() {
-                var usuario = document.getElementById("usuario").value;
-                var senha = document.getElementById("senha").value;
-                var mensagem = document.getElementById("mensagem");
-            
-                if (usuario === "user" && senha === "1234") {
-                    mensagem.innerHTML = "Login realizado com sucesso.";
+        <script>
+                function validarLogin() {
+                    var usuario = document.getElementById("usuario").value;
+                    var senha = document.getElementById("senha").value;
+                    var mensagem = document.getElementById("mensagem");
                 
-                } else {
-                    mensagem.innerHTML = "Usuário ou senha incorretos!";
+                    if (usuario === "user" && senha === "1234") {
+                        mensagem.innerHTML = "Login realizado com sucesso.";
+                    
+                    } else {
+                        mensagem.innerHTML = "Usuário ou senha incorretos!";
+                    }
+                    return false; //impedir o carragamento da página
                 }
-                return false; //impedir o carragamento da página
-            }
-    </script>
-</body>
+        </script>
+    </body>
 </html>
